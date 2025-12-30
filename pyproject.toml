@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spa2swagger"
+version = "1.0.0"
+description = "Extract API endpoints from Single Page Applications and generate Swagger/OpenAPI documentation"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "SPA2Swagger Contributors"}
+]
+keywords = ["spa", "swagger", "openapi", "api", "documentation", "javascript", "endpoints"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Documentation",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Utilities",
+]
+
+dependencies = [
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "urllib3>=1.26.0",
+]
+
+[project.scripts]
+spa2swagger = "spa2swagger:main"
+
+[project.urls]
+Homepage = "https://github.com/fang0654/spa2swagger"
+Issues = "https://github.com/fang0654/spa2swagger/issues"
+
+[tool.setuptools]
+py-modules = ["spa2swagger"]
+
+[tool.setuptools.package-data]
+"*" = ["README.md"]
+
